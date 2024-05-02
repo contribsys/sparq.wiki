@@ -27,7 +27,7 @@ I believe constraints are liberating. These constraints are the differentiator f
 
 ### Commercial
 
-If Sparq is successful, we envision providing commercial extensions for project sustainability, e.g. Sparq Pro or similar. Examples include:
+If Sparq is successful, we envision providing commercial extensions for project sustainability. Examples include:
 
 * Desktop or Web UIs for easier administration.
 * Tooling for off-machine backups or real-time replication.
